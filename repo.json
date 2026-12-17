@@ -1,0 +1,12 @@
+{
+  "name": "Kotori Official Repo",
+  "packages": [
+    {
+      "id": "com.blshu.testapp",
+      "name": "Test Package",
+      "version": "1.0.0",
+      "description": "Kotori + Hanayo 첫 공식 테스트 패키지",
+      "apkUrl": "https://raw.githubusercontent.com/Blshu/kotori-repo/main/apks/test.apk"
+    }
+  ]
+}
