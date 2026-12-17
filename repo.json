@@ -11,9 +11,9 @@
     {
       "id": "com.blshu.hanayo",
       "name": "Hanayo",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Kotori 기반 Sileo 스타일 패키지 매니저",
-      "apkUrl": "https://github.com/Blshu/Hanayo/releases/download/v1.0.0/Hanayo.apk"
+      "apkUrl": "https://github.com/Blshu/Hanayo/releases/download/v1.0.1/Hanayo.apk"
     }
   ]
 }
