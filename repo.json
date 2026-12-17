@@ -6,7 +6,7 @@
       "name": "APKADB",
       "version": "1.0.0",
       "description": "APK Installer with ADB",
-      "apkUrl": "https://github.com/Blshu/kotori-repo/releases/download/v1.0.0-apkadb/apkadb.apk"
+      "apkUrl": "https://github.com/Blshu/kotori-repo/releases/download/v1.0.1-apkadb/apkadb.apk"
     }
   ]
 }
